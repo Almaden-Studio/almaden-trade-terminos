@@ -1,0 +1,5 @@
+# Publish only the website itself. Everything else in the repository is ignored.
+# A new page folder or file must be added here, or Cloudflare will not publish it.
+/*
+!/index.html
+!/styles.css
